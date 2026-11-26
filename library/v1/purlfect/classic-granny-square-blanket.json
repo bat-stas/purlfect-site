@@ -1,0 +1,170 @@
+{
+ "id": "classic-granny-square-blanket",
+ "title": "Classic Granny Square Blanket",
+ "craft": "crochet",
+ "level": "beginner",
+ "type": "blanket",
+ "summary": "The granny square every crocheter starts with, made into a throw. Six rounds of 3-dc clusters in three colors make one 6 in square; 48 squares are slip-stitched together in 6 rows of 8 and finished with one round of double crochet. Nothing but chains, double crochet and slip stitches.",
+ "materials": [
+  {
+   "name": "Worsted-weight yarn (CYC 4), color A",
+   "amount": "about 400 yd (365 m)",
+   "note": "Rounds 1–3 of every square."
+  },
+  {
+   "name": "Worsted-weight yarn (CYC 4), color B",
+   "amount": "about 600 yd (550 m)",
+   "note": "Rounds 4–5 of every square."
+  },
+  {
+   "name": "Worsted-weight yarn (CYC 4), color C",
+   "amount": "about 550 yd (505 m)",
+   "note": "Round 6, the joining and the border."
+  }
+ ],
+ "tools": [
+  "5 mm (H-8) hook",
+  "yarn needle",
+  "scissors",
+  "rust-proof pins for blocking"
+ ],
+ "gauge": "One square measures 6 in (15 cm) after blocking. Exact gauge is not critical; if your square is smaller, the blanket is smaller.",
+ "finishedSize": "About 37 × 49 in (94 × 124 cm) after the border; 48 squares in 6 rows of 8.",
+ "abbreviations": [
+  {
+   "short": "ch",
+   "long": "chain"
+  },
+  {
+   "short": "dc",
+   "long": "double crochet"
+  },
+  {
+   "short": "sl st",
+   "long": "slip stitch"
+  },
+  {
+   "short": "sp",
+   "long": "space"
+  },
+  {
+   "short": "rnd",
+   "long": "round"
+  },
+  {
+   "short": "rep",
+   "long": "repeat"
+  },
+  {
+   "short": "st(s)",
+   "long": "stitch(es)"
+  },
+  {
+   "short": "*",
+   "long": "repeat the steps after the asterisk as told"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Square (make 48)",
+   "rows": [
+    {
+     "label": "Rnd 1",
+     "text": "With A, ch 4, join with sl st in first ch to form a ring. Ch 3, 2 dc in ring, *ch 2, 3 dc in ring; rep from * twice, ch 2, join in top of ch-3. (12 sts)",
+     "repeatCount": 1,
+     "stitchCount": 12,
+     "colourChange": null
+    },
+    {
+     "label": "Rnd 2",
+     "text": "Sl st to first ch-2 sp, ch 3, (2 dc, ch 2, 3 dc) in same sp, *ch 1, (3 dc, ch 2, 3 dc) in next ch-2 sp; rep from * twice, ch 1, join. (24 sts)",
+     "repeatCount": 1,
+     "stitchCount": 24,
+     "colourChange": null
+    },
+    {
+     "label": "Rnd 3",
+     "text": "Sl st to corner sp, ch 3, (2 dc, ch 2, 3 dc) in same sp, *ch 1, 3 dc in next ch-1 sp, ch 1, (3 dc, ch 2, 3 dc) in corner sp; rep from * around, join. (36 sts)",
+     "repeatCount": 1,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rnd 4",
+     "text": "Change to B. Rep Rnd 3, working 3 dc in each ch-1 sp along the sides. (48 sts)",
+     "repeatCount": 1,
+     "stitchCount": 48,
+     "colourChange": "Change to B"
+    },
+    {
+     "label": "Rnd 5",
+     "text": "Without changing color, rep Rnd 4, keeping (3 dc, ch 2, 3 dc) in every corner sp. (60 sts)",
+     "repeatCount": 1,
+     "stitchCount": 60,
+     "colourChange": null
+    },
+    {
+     "label": "Rnd 6",
+     "text": "Change to C. Rep Rnd 5. Fasten off and weave in the ends with the yarn needle. (72 sts)",
+     "repeatCount": 1,
+     "stitchCount": 72,
+     "colourChange": "Change to C"
+    }
+   ],
+   "counter": {
+    "kind": "rows",
+    "title": "Rounds",
+    "repeatEvery": null
+   },
+   "repeat": 48
+  },
+  {
+   "title": "Joining",
+   "rows": [
+    {
+     "label": "Strips 1–6",
+     "text": "Lay the 48 squares out in 6 rows of 8 and move them around until you like the colors. Take the 8 squares of one row. Hold the first two squares right sides together and join C with a sl st through the back loops of both corner sps; sl st through the back loops of each pair of sts across the side, 18 sl sts from corner sp to corner sp; fasten off. Join the next square to the strip the same way until the 8 squares are joined by 7 seams. Make 6 strips. (126 sts)",
+     "repeatCount": 6,
+     "stitchCount": 126,
+     "colourChange": null
+    },
+    {
+     "label": "Long seams 1–5",
+     "text": "Hold two strips right sides together, matching the seams. Join C with a sl st in the corner sps at one end and sl st through the back loops along the whole length: 18 sl sts across each square and 1 sl st through the pair of corner sps where two squares meet. Fasten off. Repeat until all 6 strips are joined. (151 sts)",
+     "repeatCount": 5,
+     "stitchCount": 151,
+     "colourChange": null
+    }
+   ],
+   "counter": null
+  },
+  {
+   "title": "Border",
+   "rows": [
+    {
+     "label": "Rnd 1",
+     "text": "With C, join with a sl st in any corner sp of the blanket. Ch 3, (2 dc, ch 2, 3 dc) in the same sp. Along each edge, dc in each dc and in each ch-1 sp, and 1 dc in each of the two corner sps where two squares meet; work (3 dc, ch 2, 3 dc) in each of the other three corner sps of the blanket. Join in top of ch-3. Fasten off and weave in the ends. (716 sts)",
+     "repeatCount": 1,
+     "stitchCount": 716,
+     "colourChange": null
+    }
+   ],
+   "counter": null
+  }
+ ],
+ "notes": [
+  "Stitch counts are dc only; chain spaces are not counted. The ch-3 at the start of a round counts as the first dc.",
+  "To change color at the start of a round, fasten off the old color, join the new one with a sl st in any corner sp and ch 3 to begin.",
+  "Blocking: pin each square to 6 in, mist lightly with water and leave it to dry flat.",
+  "The Rounds counter counts the six rounds of one square. Reset it when you start the next square; 48 squares make the throw.",
+  "48 squares in 6 rows of 8 make a throw of about 36 × 48 in before the border. Add squares for a bigger blanket: every extra row of 8 adds about 6 in."
+ ],
+ "counters": [
+  {
+   "kind": "repeats",
+   "title": "Squares",
+   "repeatEvery": 6,
+   "target": 48
+  }
+ ]
+}

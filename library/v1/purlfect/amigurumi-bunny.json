@@ -1,0 +1,267 @@
+{
+  "id": "amigurumi-bunny",
+  "title": "Amigurumi Bunny",
+  "craft": "crochet",
+  "level": "easy",
+  "type": "toy",
+  "summary": "A pocket-sized bunny from three simple shapes: a round head, an egg-shaped body and two flat ears, all in single crochet spirals. Sew the pieces together, embroider a face, and it is done. If you have made the Amigurumi Ball, you already know every stitch.",
+  "materials": [
+    {
+      "name": "Worsted-weight yarn (CYC 4), color A",
+      "amount": "about 60 yd (55 m)",
+      "note": "The bunny: cream, grey, brown or any color you like."
+    },
+    {
+      "name": "Scraps of pink and black yarn",
+      "amount": "about 1 yd (1 m) each",
+      "note": "Nose and eyes. Embroidered eyes are safest for small children."
+    },
+    {
+      "name": "Polyester fiberfill",
+      "amount": "a handful",
+      "note": "Head and body only; the ears stay flat."
+    }
+  ],
+  "tools": [
+    "3.5 mm (E-4) hook",
+    "stitch marker",
+    "yarn needle",
+    "scissors",
+    "optional: two 6 mm safety eyes"
+  ],
+  "gauge": "About 18 sc and 20 rnds = 4 in (10 cm) worked tightly. Gauge only changes the size of the bunny.",
+  "finishedSize": "About 5.5 in (14 cm) tall to the tips of the ears; the head is about 2 in (5 cm) across.",
+  "abbreviations": [
+    {
+      "short": "sc",
+      "long": "single crochet"
+    },
+    {
+      "short": "inc",
+      "long": "increase: 2 sc in the same st"
+    },
+    {
+      "short": "dec",
+      "long": "decrease: single crochet the next 2 sts together"
+    },
+    {
+      "short": "st(s)",
+      "long": "stitch(es)"
+    },
+    {
+      "short": "rnd",
+      "long": "round"
+    },
+    {
+      "short": "rep",
+      "long": "repeat"
+    },
+    {
+      "short": "*",
+      "long": "repeat the steps after the asterisk as told"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Head",
+      "rows": [
+        {
+          "label": "Rnd 1",
+          "text": "With A, make a magic ring and work 6 sc into it. Pull the tail to close the ring. (6 sc)",
+          "repeatCount": 1,
+          "stitchCount": 6,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 2",
+          "text": "Inc in each st around. (12 sc)",
+          "repeatCount": 1,
+          "stitchCount": 12,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 3",
+          "text": "*Sc in next st, inc in next st; rep from * around. (18 sc)",
+          "repeatCount": 1,
+          "stitchCount": 18,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 4",
+          "text": "*Sc in next 2 sts, inc in next st; rep from * around. (24 sc)",
+          "repeatCount": 1,
+          "stitchCount": 24,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 5",
+          "text": "*Sc in next 3 sts, inc in next st; rep from * around. (30 sc)",
+          "repeatCount": 1,
+          "stitchCount": 30,
+          "colourChange": null
+        },
+        {
+          "label": "Rnds 6–10",
+          "text": "Sc in each st around. (30 sc)",
+          "repeatCount": 5,
+          "stitchCount": 30,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 11",
+          "text": "If you are using safety eyes, fix them now between Rnds 7 and 8, 6 sts apart. *Sc in next 3 sts, dec over next 2 sts; rep from * around. (24 sc)",
+          "repeatCount": 1,
+          "stitchCount": 24,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 12",
+          "text": "*Sc in next 2 sts, dec over next 2 sts; rep from * around. Stuff the head firmly. (18 sc)",
+          "repeatCount": 1,
+          "stitchCount": 18,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 13",
+          "text": "*Sc in next st, dec over next 2 sts; rep from * around. Top up the stuffing. (12 sc)",
+          "repeatCount": 1,
+          "stitchCount": 12,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 14",
+          "text": "Dec around. Fasten off, leaving a long tail. Thread the tail through the front loops of the remaining sts and pull tight to close. (6 sc)",
+          "repeatCount": 1,
+          "stitchCount": 6,
+          "colourChange": null
+        }
+      ],
+      "counter": {
+        "kind": "rows",
+        "title": "Rounds",
+        "repeatEvery": null
+      }
+    },
+    {
+      "title": "Body",
+      "rows": [
+        {
+          "label": "Rnd 1",
+          "text": "With A, make a magic ring and work 6 sc into it. Pull the tail to close the ring. (6 sc)",
+          "repeatCount": 1,
+          "stitchCount": 6,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 2",
+          "text": "Inc in each st around. (12 sc)",
+          "repeatCount": 1,
+          "stitchCount": 12,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 3",
+          "text": "*Sc in next st, inc in next st; rep from * around. (18 sc)",
+          "repeatCount": 1,
+          "stitchCount": 18,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 4",
+          "text": "*Sc in next 2 sts, inc in next st; rep from * around. (24 sc)",
+          "repeatCount": 1,
+          "stitchCount": 24,
+          "colourChange": null
+        },
+        {
+          "label": "Rnds 5–8",
+          "text": "Sc in each st around. (24 sc)",
+          "repeatCount": 4,
+          "stitchCount": 24,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 9",
+          "text": "*Sc in next 2 sts, dec over next 2 sts; rep from * around. (18 sc)",
+          "repeatCount": 1,
+          "stitchCount": 18,
+          "colourChange": null
+        },
+        {
+          "label": "Rnds 10–11",
+          "text": "Sc in each st around. (18 sc)",
+          "repeatCount": 2,
+          "stitchCount": 18,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 12",
+          "text": "*Sc in next st, dec over next 2 sts; rep from * around. Stuff the body firmly. Fasten off, leaving a long tail for sewing; the top stays open. (12 sc)",
+          "repeatCount": 1,
+          "stitchCount": 12,
+          "colourChange": null
+        }
+      ],
+      "counter": {
+        "kind": "rows",
+        "title": "Rounds",
+        "repeatEvery": null
+      }
+    },
+    {
+      "title": "Ears (make 2)",
+      "rows": [
+        {
+          "label": "Rnd 1",
+          "text": "With A, make a magic ring and work 6 sc into it. Pull the tail to close the ring. (6 sc)",
+          "repeatCount": 1,
+          "stitchCount": 6,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 2",
+          "text": "*Sc in next st, inc in next st; rep from * around. (9 sc)",
+          "repeatCount": 1,
+          "stitchCount": 9,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 3",
+          "text": "*Sc in next 2 sts, inc in next st; rep from * around. (12 sc)",
+          "repeatCount": 1,
+          "stitchCount": 12,
+          "colourChange": null
+        },
+        {
+          "label": "Rnds 4–9",
+          "text": "Sc in each st around. (12 sc)",
+          "repeatCount": 6,
+          "stitchCount": 12,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 10",
+          "text": "*Sc in next 2 sts, dec over next 2 sts; rep from * around. Fasten off, leaving a long tail. Do not stuff; press the ear flat. (9 sc)",
+          "repeatCount": 1,
+          "stitchCount": 9,
+          "colourChange": null
+        }
+      ],
+      "counter": {
+        "kind": "rows",
+        "title": "Rounds",
+        "repeatEvery": null
+      }
+    }
+  ],
+  "notes": [
+    "Worked in continuous rounds (a spiral): do not join or chain at the end of a round. Put a stitch marker in the first st of each round and move it up as you go.",
+    "Inc = 2 sc in the same st. Dec = single crochet the next 2 sts together; the invisible decrease (insert the hook under the front loop only of each of the 2 sts, then finish the sc) gives the smoothest fabric.",
+    "Work tightly so the stuffing does not show through. If it does, go down a hook size.",
+    "The Rounds counter counts one ear; reset it for the second ear.",
+    "Assembly: sew the open top of the body (12 sts) to the underside of the head with the body's tail, covering the head's closing (Rnd 14). Flatten each ear, fold its base in half and sew it to the top of the head over Rnds 2–3, the two ears about 4 sts apart.",
+    "Face: with black yarn, embroider each eye as two short straight stitches between Rnds 7 and 8 of the head, 6 sts apart. With pink, embroider a small V for the nose over Rnd 9, centered between the eyes. Hide the yarn ends inside the head.",
+    "For a child under 3, always embroider the eyes; never use safety eyes or buttons.",
+    "Optional tail: a small pom-pom or a tight bobble of white yarn sewn to the back of the body at Rnd 4."
+  ]
+}

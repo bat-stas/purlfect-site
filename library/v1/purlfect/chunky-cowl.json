@@ -1,0 +1,91 @@
+{
+  "id": "chunky-cowl",
+  "title": "Chunky Cowl",
+  "craft": "crochet",
+  "level": "beginner",
+  "type": "accessory",
+  "summary": "A warm two-color cowl in half double crochet with bulky yarn: chain a ring, work 14 rounds, change color halfway. It takes an evening or two and shows off a good color pairing.",
+  "materials": [
+    {
+      "name": "Bulky-weight yarn (CYC 5), color A",
+      "amount": "about 80 yd (75 m); one 100 g skein",
+      "note": "Rounds 1–7."
+    },
+    {
+      "name": "Bulky-weight yarn (CYC 5), color B",
+      "amount": "about 80 yd (75 m); one 100 g skein",
+      "note": "Rounds 8–14."
+    }
+  ],
+  "tools": [
+    "8 mm (L-11) hook",
+    "yarn needle",
+    "scissors"
+  ],
+  "gauge": "9 hdc and 6 rnds = 4 in (10 cm).",
+  "finishedSize": "About 31 in (79 cm) around and 9 in (23 cm) tall.",
+  "abbreviations": [
+    {
+      "short": "ch",
+      "long": "chain"
+    },
+    {
+      "short": "hdc",
+      "long": "half double crochet"
+    },
+    {
+      "short": "sl st",
+      "long": "slip stitch"
+    },
+    {
+      "short": "st(s)",
+      "long": "stitch(es)"
+    },
+    {
+      "short": "rnd",
+      "long": "round"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Cowl",
+      "rows": [
+        {
+          "label": "Rnd 1",
+          "text": "With A, ch 70. Being careful not to twist the chain, join with a sl st in the first ch to form a ring. Ch 2 (does not count as a st), hdc in each ch around, join with a sl st in the first hdc. (70 sts)",
+          "repeatCount": 1,
+          "stitchCount": 70,
+          "colourChange": null
+        },
+        {
+          "label": "Rnds 2–7",
+          "text": "Ch 2, hdc in each st around, join with a sl st in the first hdc. (70 sts)",
+          "repeatCount": 6,
+          "stitchCount": 70,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 8",
+          "text": "Change to B. Ch 2, hdc in each st around, join with a sl st in the first hdc. (70 sts)",
+          "repeatCount": 1,
+          "stitchCount": 70,
+          "colourChange": "Change to B"
+        },
+        {
+          "label": "Rnds 9–14",
+          "text": "Ch 2, hdc in each st around, join with a sl st in the first hdc. After Rnd 14, fasten off and weave in the ends. (70 sts)",
+          "repeatCount": 6,
+          "stitchCount": 70,
+          "colourChange": null
+        }
+      ],
+      "counter": null
+    }
+  ],
+  "notes": [
+    "The ch 2 at the start of each round does not count as a stitch: work the first hdc into the same st as the join, and do not work into the ch-2 at the end of the round.",
+    "Count the first round: 70 hdc. Every round after that has the same number of stitches, so a quick count every few rounds is all the checking you need.",
+    "To change color, work the joining sl st of Rnd 7 up to its last pull-through, then pull B through instead of A. Cut A, leaving a tail to weave in.",
+    "The joins run up the cowl as a faint seam; wear it at the back. For a taller cowl, work more rounds of B: each round takes about 10 yd (9 m)."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "baby-blanket",
+  "title": "Colour Block Baby Blanket",
+  "craft": "knit",
+  "level": "easy",
+  "type": "baby",
+  "summary": "A soft stockinette blanket in three colour blocks, framed by a seed stitch border that keeps the edges flat. Cast on once, knit 180 rows, change colour twice. The borders are worked as you go, so there is nothing to pick up at the end.",
+  "materials": [
+    {
+      "name": "Worsted-weight yarn, colour A",
+      "amount": "About 250 yd / 230 m (two 100 g skeins)",
+      "note": "Choose a machine-washable yarn (superwash wool, cotton or acrylic) for a baby."
+    },
+    {
+      "name": "Worsted-weight yarn, colour B",
+      "amount": "About 250 yd / 230 m (two 100 g skeins)",
+      "note": "Same weight and fibre as A."
+    },
+    {
+      "name": "Worsted-weight yarn, colour C",
+      "amount": "About 250 yd / 230 m (two 100 g skeins)",
+      "note": "Same weight and fibre as A."
+    }
+  ],
+  "tools": [
+    "US 8 / 5 mm circular needle, 29 in / 80 cm or longer (worked flat; the cable holds the width)",
+    "2 stitch markers (optional), to mark the 6-st borders",
+    "Tapestry needle"
+  ],
+  "gauge": "18 sts and 24 rows = 4 in / 10 cm in stockinette stitch on US 8 / 5 mm, after blocking.",
+  "finishedSize": "About 27 in × 30 in / 68 × 76 cm after blocking.",
+  "abbreviations": [
+    {
+      "short": "CO",
+      "long": "cast on"
+    },
+    {
+      "short": "BO",
+      "long": "bind off"
+    },
+    {
+      "short": "k",
+      "long": "knit"
+    },
+    {
+      "short": "p",
+      "long": "purl"
+    },
+    {
+      "short": "RS",
+      "long": "right side"
+    },
+    {
+      "short": "WS",
+      "long": "wrong side"
+    },
+    {
+      "short": "st(s)",
+      "long": "stitch(es)"
+    },
+    {
+      "short": "rep",
+      "long": "repeat"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Bottom border (A)",
+      "rows": [
+        {
+          "label": "Rows 1–6",
+          "text": "With A, CO 120 sts. Row 1 (RS): *k1, p1; rep from * to end. Row 2 (WS): *p1, k1; rep from * to end. Rep these 2 rows twice more — 6 rows of seed stitch. (120 sts)",
+          "repeatCount": 6,
+          "stitchCount": 120,
+          "colourChange": null
+        }
+      ],
+      "counter": null
+    },
+    {
+      "title": "Body",
+      "rows": [
+        {
+          "label": "Rows 7–60",
+          "text": "Row 7 (RS): [k1, p1] 3 times, knit to last 6 sts, [k1, p1] 3 times. Row 8 (WS): [p1, k1] 3 times, purl to last 6 sts, [p1, k1] 3 times. Rep these 2 rows to row 60 (27 repeats): stockinette with a 6-st seed border at each edge. (120 sts)",
+          "repeatCount": 54,
+          "stitchCount": 120,
+          "colourChange": null
+        },
+        {
+          "label": "Rows 61–120",
+          "text": "Change to B at the start of row 61 (RS); cut A leaving a 6 in / 15 cm tail. Continue the 2-row body pattern (30 repeats). (120 sts)",
+          "repeatCount": 60,
+          "stitchCount": 120,
+          "colourChange": "Change to B"
+        },
+        {
+          "label": "Rows 121–174",
+          "text": "Change to C at the start of row 121 (RS); cut B. Continue the 2-row body pattern (27 repeats). (120 sts)",
+          "repeatCount": 54,
+          "stitchCount": 120,
+          "colourChange": "Change to C"
+        }
+      ],
+      "counter": null
+    },
+    {
+      "title": "Top border (C)",
+      "rows": [
+        {
+          "label": "Rows 175–180",
+          "text": "Row 175 (RS): *k1, p1; rep from * to end. Row 176 (WS): *p1, k1; rep from * to end. Rep these 2 rows twice more — 6 rows of seed stitch. (120 sts)",
+          "repeatCount": 6,
+          "stitchCount": 120,
+          "colourChange": null
+        }
+      ],
+      "counter": null
+    }
+  ],
+  "notes": [
+    "Finishing: BO all sts loosely in pattern (knit the knits, purl the purls) on the RS. Weave in ends along the border. Wet-block gently to 27 × 30 in / 68 × 76 cm to relax the stockinette and set the borders.",
+    "Odd rows are RS rows throughout (row 1 is RS). The colour changes at rows 61 and 121 are both RS rows, so every join sits on the same edge.",
+    "Seed stitch rule: knit the stitches that look like purls and purl the ones that look like knits. If a border stitch looks wrong, that is why.",
+    "Each colour block is 60 rows, about 10 in / 25 cm: A is rows 1–60 including the bottom border, B rows 61–120, C rows 121–180 including the top border.",
+    "Size: add stitches in multiples of 2 (keeps the seed stitch even) and rows in multiples of 2, and move the colour changes to keep the blocks equal."
+  ]
+}

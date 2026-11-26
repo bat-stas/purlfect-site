@@ -1,0 +1,119 @@
+{
+  "id": "triangle-shawl",
+  "title": "Simple Triangle Shawl",
+  "craft": "knit",
+  "level": "easy",
+  "type": "shawl",
+  "summary": "A garter stitch triangle worked from the bottom point up: cast on 3 sts and increase one stitch at each edge on every right-side row until the top edge is as wide as you like. All knit, one increase to learn, and the shape takes care of itself.",
+  "materials": [
+    {
+      "name": "DK-weight yarn",
+      "amount": "About 450 yd / 410 m (four 50 g balls)",
+      "note": "Anything from a soft wool to a cotton blend; a hand-dyed or gradient yarn makes the plain fabric shine."
+    }
+  ],
+  "tools": [
+    "US 7 / 4.5 mm circular needle, 32 in / 80 cm or longer (to hold the growing stitch count)",
+    "Tapestry needle",
+    "Removable stitch marker or safety pin (to mark the RS)",
+    "Blocking pins or wires (optional)"
+  ],
+  "gauge": "20 sts and 40 rows (20 garter ridges) = 4 in / 10 cm in garter stitch on US 7 / 4.5 mm, after blocking. Gauge is not critical; a different gauge changes the size and the yardage.",
+  "finishedSize": "About 45 in / 114 cm along the top edge and 22 in / 56 cm deep at the centre, after blocking.",
+  "abbreviations": [
+    {
+      "short": "CO",
+      "long": "cast on"
+    },
+    {
+      "short": "BO",
+      "long": "bind off"
+    },
+    {
+      "short": "k",
+      "long": "knit"
+    },
+    {
+      "short": "kfb",
+      "long": "knit into the front and then the back of the next stitch (1 st increased)"
+    },
+    {
+      "short": "RS",
+      "long": "right side"
+    },
+    {
+      "short": "WS",
+      "long": "wrong side"
+    },
+    {
+      "short": "st(s)",
+      "long": "stitch(es)"
+    },
+    {
+      "short": "rep",
+      "long": "repeat"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Set-up",
+      "rows": [
+        {
+          "label": "Row 1 (RS)",
+          "text": "CO 3 sts. Kfb, k1, kfb. (5 sts)",
+          "repeatCount": 1,
+          "stitchCount": 5,
+          "colourChange": null
+        },
+        {
+          "label": "Row 2 (WS)",
+          "text": "Knit. (5 sts)",
+          "repeatCount": 1,
+          "stitchCount": 5,
+          "colourChange": null
+        }
+      ],
+      "counter": null
+    },
+    {
+      "title": "Body",
+      "rows": [
+        {
+          "label": "Rows 3–60",
+          "text": "Row N (RS): k1, kfb, knit to last 2 sts, kfb, k1 — 2 sts increased. Row N+1 (WS): knit. Rep these 2 rows; +2 sts every RS row. Rows 3–60 are 29 repeats: 35 sts after row 31, 63 sts after row 60.",
+          "repeatCount": 58,
+          "stitchCount": 63,
+          "colourChange": null
+        },
+        {
+          "label": "Rows 61–120",
+          "text": "Continue the 2-row repeat. Row N (RS): k1, kfb, knit to last 2 sts, kfb, k1. Row N+1 (WS): knit. 30 repeats; +2 sts every RS row: 93 sts after row 90, 123 sts after row 120.",
+          "repeatCount": 60,
+          "stitchCount": 123,
+          "colourChange": null
+        },
+        {
+          "label": "Rows 121–180",
+          "text": "Continue the 2-row repeat. Row N (RS): k1, kfb, knit to last 2 sts, kfb, k1. Row N+1 (WS): knit. 30 repeats; +2 sts every RS row: 153 sts after row 150, 183 sts after row 180.",
+          "repeatCount": 60,
+          "stitchCount": 183,
+          "colourChange": null
+        },
+        {
+          "label": "Rows 181–220",
+          "text": "Continue the 2-row repeat. Row N (RS): k1, kfb, knit to last 2 sts, kfb, k1. Row N+1 (WS): knit. 20 repeats; +2 sts every RS row: 203 sts after row 200, 223 sts after row 220. Stop here, or keep repeating the 2 rows until the shawl is the size you want (ending after a WS row) and add the extra rows to your counter goal.",
+          "repeatCount": 40,
+          "stitchCount": 223,
+          "colourChange": null
+        }
+      ],
+      "counter": null
+    }
+  ],
+  "notes": [
+    "Finishing: BO all sts loosely on a RS row (a needle one or two sizes larger keeps the top edge stretchy). Weave in ends. Soak, squeeze out the water in a towel and pin the shawl flat to its finished measurements; let it dry completely.",
+    "Stitch count check: after any WS row you have (row number + 3) sts — after row 120, 123 sts. Count every 20 rows or so and you will never be far off.",
+    "Garter stitch is reversible, so mark the RS with the removable marker on row 1; the increases must always land on the same side.",
+    "Yardage grows with the square of the rows: the last 40 rows (181–220) use more yarn than the first 120. If you are running short, stop after any WS row and bind off."
+  ]
+}

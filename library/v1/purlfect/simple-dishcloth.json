@@ -1,0 +1,85 @@
+{
+  "id": "simple-dishcloth",
+  "title": "Simple Dishcloth",
+  "craft": "crochet",
+  "level": "beginner",
+  "type": "home",
+  "summary": "A square of single crochet in kitchen cotton with a one-round border. It is the first thing to make when you are learning: one stitch, straight edges, and a cloth you will use every day. Make a stack in different colors.",
+  "materials": [
+    {
+      "name": "Worsted-weight cotton yarn (CYC 4)",
+      "amount": "about 80 yd (75 m); one 50 g ball",
+      "note": "Kitchen cotton; it absorbs well and takes hot washes."
+    }
+  ],
+  "tools": [
+    "5 mm (H-8) hook",
+    "yarn needle",
+    "scissors"
+  ],
+  "gauge": "14 sc and 16 rows = 4 in (10 cm). Gauge only changes the size of the cloth.",
+  "finishedSize": "About 9 in (23 cm) square after the border.",
+  "abbreviations": [
+    {
+      "short": "ch",
+      "long": "chain"
+    },
+    {
+      "short": "sc",
+      "long": "single crochet"
+    },
+    {
+      "short": "sl st",
+      "long": "slip stitch"
+    },
+    {
+      "short": "st(s)",
+      "long": "stitch(es)"
+    },
+    {
+      "short": "rnd",
+      "long": "round"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Body",
+      "rows": [
+        {
+          "label": "Row 1",
+          "text": "Ch 32. Sc in 2nd ch from hook and in each ch across. (31 sc)",
+          "repeatCount": 1,
+          "stitchCount": 31,
+          "colourChange": null
+        },
+        {
+          "label": "Rows 2–34",
+          "text": "Ch 1, turn. Sc in each st across. (31 sc)",
+          "repeatCount": 33,
+          "stitchCount": 31,
+          "colourChange": null
+        }
+      ],
+      "counter": null
+    },
+    {
+      "title": "Border",
+      "rows": [
+        {
+          "label": "Rnd 1",
+          "text": "Do not turn. Ch 1, 3 sc in the last st of Row 34 (corner). Rotate the work so the side edge is on top: sc in the end of each of the next 33 rows. Rotate again: working in the free loops of the foundation chain, 3 sc in the first loop (corner), sc in each of the next 29 loops, 3 sc in the last loop (corner). Rotate: sc in the end of each of the next 33 rows up the other side. Rotate: 3 sc in the first st of Row 34 (corner), sc in each of the next 29 sts. Join with a sl st in the first sc. Fasten off and weave in the ends. (136 sc)",
+          "repeatCount": 1,
+          "stitchCount": 136,
+          "colourChange": null
+        }
+      ],
+      "counter": null
+    }
+  ],
+  "notes": [
+    "Worked back and forth in rows, then one round of sc around the edge. The ch 1 at the start of a row does not count as a stitch.",
+    "Count your stitches every few rows: 31 sc in every row keeps the edges straight. The most common slip is missing the last st of a row.",
+    "Cotton stretches a little when wet and shrinks back as it dries flat.",
+    "For a bigger cloth, chain more and work more rows; keep the rows about equal to the stitches plus 3 (for example ch 38, 37 sc, 40 rows)."
+  ]
+}

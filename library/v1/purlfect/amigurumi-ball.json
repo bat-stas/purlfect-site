@@ -1,0 +1,161 @@
+{
+  "id": "amigurumi-ball",
+  "title": "Amigurumi Ball",
+  "craft": "crochet",
+  "level": "beginner",
+  "type": "toy",
+  "summary": "A small stuffed ball worked in a spiral: the magic ring, even increases, a band of plain rounds, then even decreases. It teaches every amigurumi move in an afternoon, and the result is a juggling ball, a cat toy or a baby's first ball.",
+  "materials": [
+    {
+      "name": "Worsted-weight yarn (CYC 4)",
+      "amount": "about 30 yd (28 m)",
+      "note": "Acrylic or cotton; one color or a stripe per band."
+    },
+    {
+      "name": "Polyester fiberfill",
+      "amount": "a small handful",
+      "note": "Stuff firmly: the ball should feel springy."
+    }
+  ],
+  "tools": [
+    "3.5 mm (E-4) hook",
+    "stitch marker",
+    "yarn needle",
+    "scissors"
+  ],
+  "gauge": "About 18 sc and 20 rnds = 4 in (10 cm) worked tightly. Gauge only changes the size of the ball.",
+  "finishedSize": "About 2.5 in (6.5 cm) across.",
+  "abbreviations": [
+    {
+      "short": "sc",
+      "long": "single crochet"
+    },
+    {
+      "short": "inc",
+      "long": "increase: 2 sc in the same st"
+    },
+    {
+      "short": "dec",
+      "long": "decrease: single crochet the next 2 sts together"
+    },
+    {
+      "short": "st(s)",
+      "long": "stitch(es)"
+    },
+    {
+      "short": "rnd",
+      "long": "round"
+    },
+    {
+      "short": "rep",
+      "long": "repeat"
+    },
+    {
+      "short": "*",
+      "long": "repeat the steps after the asterisk as told"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Ball",
+      "rows": [
+        {
+          "label": "Rnd 1",
+          "text": "Make a magic ring and work 6 sc into it. Pull the tail to close the ring. (6 sc)",
+          "repeatCount": 1,
+          "stitchCount": 6,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 2",
+          "text": "Inc in each st around. (12 sc)",
+          "repeatCount": 1,
+          "stitchCount": 12,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 3",
+          "text": "*Sc in next st, inc in next st; rep from * around. (18 sc)",
+          "repeatCount": 1,
+          "stitchCount": 18,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 4",
+          "text": "*Sc in next 2 sts, inc in next st; rep from * around. (24 sc)",
+          "repeatCount": 1,
+          "stitchCount": 24,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 5",
+          "text": "*Sc in next 3 sts, inc in next st; rep from * around. (30 sc)",
+          "repeatCount": 1,
+          "stitchCount": 30,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 6",
+          "text": "*Sc in next 4 sts, inc in next st; rep from * around. (36 sc)",
+          "repeatCount": 1,
+          "stitchCount": 36,
+          "colourChange": null
+        },
+        {
+          "label": "Rnds 7–12",
+          "text": "Sc in each st around. (36 sc)",
+          "repeatCount": 6,
+          "stitchCount": 36,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 13",
+          "text": "*Sc in next 4 sts, dec over next 2 sts; rep from * around. (30 sc)",
+          "repeatCount": 1,
+          "stitchCount": 30,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 14",
+          "text": "*Sc in next 3 sts, dec over next 2 sts; rep from * around. (24 sc)",
+          "repeatCount": 1,
+          "stitchCount": 24,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 15",
+          "text": "*Sc in next 2 sts, dec over next 2 sts; rep from * around. Stuff the ball firmly. (18 sc)",
+          "repeatCount": 1,
+          "stitchCount": 18,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 16",
+          "text": "*Sc in next st, dec over next 2 sts; rep from * around. Add a little more stuffing so the ball is round. (12 sc)",
+          "repeatCount": 1,
+          "stitchCount": 12,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 17",
+          "text": "Dec around. Fasten off, leaving a 6 in tail. Thread the tail through the front loops of the remaining sts, pull tight to close the hole and hide the tail inside the ball. (6 sc)",
+          "repeatCount": 1,
+          "stitchCount": 6,
+          "colourChange": null
+        }
+      ],
+      "counter": {
+        "kind": "rows",
+        "title": "Rounds",
+        "repeatEvery": null
+      }
+    }
+  ],
+  "notes": [
+    "Worked in continuous rounds (a spiral): do not join or chain at the end of a round. Put a stitch marker in the first st of each round and move it up as you go.",
+    "Inc = 2 sc in the same st. Dec = single crochet the next 2 sts together; the invisible decrease (insert the hook under the front loop only of each of the 2 sts, then finish the sc) gives the smoothest fabric.",
+    "Work tightly so the stuffing does not show through. If it does, go down a hook size.",
+    "Each increase round adds 6 sts; each decrease round takes 6 away. If a count is off, fix it in the next round rather than ripping back.",
+    "For a cat toy, add a pinch of dried catnip in the middle of the stuffing. For a baby, keep it all yarn and fiberfill: no bells or beads."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "garter-headband",
+  "title": "Garter Stitch Headband",
+  "craft": "knit",
+  "level": "beginner",
+  "type": "accessory",
+  "summary": "A simple band of garter stitch seamed into a ring: 14 stitches, 160 rows, one short seam. Wear it flat to keep your ears warm, or gather the seam with a wrap of yarn for a soft knot at the side.",
+  "materials": [
+    {
+      "name": "Worsted-weight yarn",
+      "amount": "About 70 yd / 65 m (less than one 100 g skein)",
+      "note": "Soft wool or a wool blend; leftovers from a hat or scarf are ideal."
+    }
+  ],
+  "tools": [
+    "US 8 / 5 mm straight or circular needles",
+    "Tapestry needle"
+  ],
+  "gauge": "18 sts and 32 rows (16 garter ridges) = 4 in / 10 cm in garter stitch on US 8 / 5 mm.",
+  "finishedSize": "About 3 in / 8 cm wide and 20 in / 51 cm around, unstretched; fits a 21–23 in / 53–58 cm head.",
+  "abbreviations": [
+    {
+      "short": "CO",
+      "long": "cast on"
+    },
+    {
+      "short": "BO",
+      "long": "bind off"
+    },
+    {
+      "short": "k",
+      "long": "knit"
+    },
+    {
+      "short": "st(s)",
+      "long": "stitch(es)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Band",
+      "rows": [
+        {
+          "label": "Rows 1–160",
+          "text": "CO 14 sts. Knit every row (garter stitch). 160 rows make 80 ridges, about 20 in / 51 cm. Try the band around your head before you bind off: it should stretch 1–2 in to fit snugly. (14 sts)",
+          "repeatCount": 160,
+          "stitchCount": 14,
+          "colourChange": null
+        }
+      ],
+      "counter": null
+    }
+  ],
+  "notes": [
+    "Finishing: BO all sts, leaving a 16 in / 40 cm tail. Bring the cast-on and bound-off edges together and sew them with the tail, using mattress stitch or a whip stitch through both edges. Weave in ends.",
+    "Optional knot: wrap a 20 in / 50 cm length of yarn tightly around the band at the seam 8–10 times so the seam gathers into a soft knot; thread the ends inside the wraps and trim.",
+    "Size: add or remove 8 rows for each inch / 2.5 cm of circumference. For a wider band CO 18 sts."
+  ]
+}

@@ -1,0 +1,242 @@
+{
+ "id": "garter-stitch-scarf",
+ "title": "Garter Stitch Scarf",
+ "craft": "knit",
+ "level": "beginner",
+ "type": "scarf",
+ "summary": "The first-scarf classic: cast on, knit every row, bind off. Garter stitch lies flat, looks the same on both sides and forgives uneven tension. Knit it in one colour, or follow the optional stripe plan for a two-colour version.",
+ "materials": [
+  {
+   "name": "Worsted-weight yarn",
+   "amount": "About 500 yd / 460 m (three 100 g skeins)",
+   "note": "For the striped version: about 250 yd / 230 m each of A and B."
+  }
+ ],
+ "tools": [
+  "US 8 / 5 mm straight or circular needles",
+  "Tapestry needle"
+ ],
+ "gauge": "18 sts and 32 rows (16 garter ridges) = 4 in / 10 cm in garter stitch on US 8 / 5 mm, after blocking. Width matters more than row gauge: knit to the length you like.",
+ "finishedSize": "About 8 in × 60 in / 20 × 152 cm.",
+ "abbreviations": [
+  {
+   "short": "CO",
+   "long": "cast on"
+  },
+  {
+   "short": "BO",
+   "long": "bind off"
+  },
+  {
+   "short": "k",
+   "long": "knit"
+  },
+  {
+   "short": "RS",
+   "long": "right side"
+  },
+  {
+   "short": "st(s)",
+   "long": "stitch(es)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Scarf",
+   "rows": [
+    {
+     "label": "Rows 1–480",
+     "text": "CO 36 sts. Knit every row. Every 2 rows make one garter ridge; 480 rows are 240 ridges, about 60 in / 152 cm. (36 sts)",
+     "repeatCount": 480,
+     "stitchCount": 36,
+     "colourChange": null
+    }
+   ],
+   "counter": null
+  },
+  {
+   "title": "Stripes (optional)",
+   "rows": [
+    {
+     "label": "Rows 1–20",
+     "text": "Two-colour version of the same 480 rows: work 20-row stripes (10 garter ridges), alternating A and B, 24 stripes in all. Rows 1–20: CO 36 sts with A and knit every row. Carry the colour not in use loosely up the edge, or cut it and weave in the ends later. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 21–40",
+     "text": "Change to B at the start of row 21. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 41–60",
+     "text": "Change to A at the start of row 41. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 61–80",
+     "text": "Change to B at the start of row 61. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 81–100",
+     "text": "Change to A at the start of row 81. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 101–120",
+     "text": "Change to B at the start of row 101. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 121–140",
+     "text": "Change to A at the start of row 121. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 141–160",
+     "text": "Change to B at the start of row 141. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 161–180",
+     "text": "Change to A at the start of row 161. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 181–200",
+     "text": "Change to B at the start of row 181. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 201–220",
+     "text": "Change to A at the start of row 201. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 221–240",
+     "text": "Change to B at the start of row 221. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 241–260",
+     "text": "Change to A at the start of row 241. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 261–280",
+     "text": "Change to B at the start of row 261. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 281–300",
+     "text": "Change to A at the start of row 281. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 301–320",
+     "text": "Change to B at the start of row 301. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 321–340",
+     "text": "Change to A at the start of row 321. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 341–360",
+     "text": "Change to B at the start of row 341. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 361–380",
+     "text": "Change to A at the start of row 361. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 381–400",
+     "text": "Change to B at the start of row 381. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 401–420",
+     "text": "Change to A at the start of row 401. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 421–440",
+     "text": "Change to B at the start of row 421. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 441–460",
+     "text": "Change to A at the start of row 441. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    },
+    {
+     "label": "Rows 461–480",
+     "text": "Change to B at the start of row 461. Knit every row. (36 sts)",
+     "repeatCount": 20,
+     "stitchCount": 36,
+     "colourChange": null
+    }
+   ],
+   "counter": {
+    "kind": "repeats",
+    "title": "Stripes",
+    "repeatEvery": 20
+   }
+  }
+ ],
+ "notes": [
+  "Finishing: BO all sts loosely knitwise, weave in the ends along a garter ridge and block lightly.",
+  "The stripe plan is an alternative to the plain rows, not an addition: the striped scarf is also 480 rows. Change colour at the start of a RS row (rows 21, 41, 61 …) so every join sits on the same edge; choose a RS and mark it with a safety pin.",
+  "Width: 36 sts at 4.5 sts per inch is 8 in / 20 cm; add or remove 4–5 sts for each inch wider or narrower.",
+  "Fringe (optional): cut 12 in / 30 cm lengths of yarn, fold each in half and loop it through every third stitch along both short ends."
+ ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "everyday-ribbed-beanie",
+  "title": "Everyday Ribbed Beanie",
+  "craft": "knit",
+  "level": "beginner",
+  "type": "hat",
+  "summary": "A close-fitting beanie knitted in the round from the brim up: a stretchy 2×2 rib brim, a plain stockinette body and a tidy eight-point crown. One skein of worsted yarn, one evening of knitting, and the first hat most knitters are proud to wear.",
+  "materials": [
+    {
+      "name": "Worsted-weight yarn",
+      "amount": "About 130 yd / 120 m (one 100 g skein)",
+      "note": "A smooth wool or wool blend shows the rib best."
+    }
+  ],
+  "tools": [
+    "US 8 / 5 mm 16 in (40 cm) circular needle",
+    "US 8 / 5 mm double-pointed needles (set of 4 or 5)",
+    "1 stitch marker",
+    "Tapestry needle"
+  ],
+  "gauge": "18 sts and 24 rnds = 4 in / 10 cm in stockinette stitch in the round on US 8 / 5 mm, after blocking.",
+  "finishedSize": "About 19.5 in / 50 cm around, unstretched; stretches to fit a 21–23 in / 53–58 cm head. About 9.5 in / 24 cm from cast-on edge to crown.",
+  "abbreviations": [
+    {
+      "short": "CO",
+      "long": "cast on"
+    },
+    {
+      "short": "k",
+      "long": "knit"
+    },
+    {
+      "short": "p",
+      "long": "purl"
+    },
+    {
+      "short": "k2tog",
+      "long": "knit 2 stitches together (1 st decreased)"
+    },
+    {
+      "short": "rnd(s)",
+      "long": "round(s)"
+    },
+    {
+      "short": "st(s)",
+      "long": "stitch(es)"
+    },
+    {
+      "short": "rep",
+      "long": "repeat"
+    },
+    {
+      "short": "DPNs",
+      "long": "double-pointed needles"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Brim",
+      "rows": [
+        {
+          "label": "Rnds 1–6",
+          "text": "Cast on 88 sts with the circular needle, place a marker and join to work in the round, taking care not to twist. Then *k2, p2; rep from * to end of every rnd. (88 sts)",
+          "repeatCount": 6,
+          "stitchCount": 88,
+          "colourChange": null
+        }
+      ],
+      "counter": {
+        "kind": "rows",
+        "title": "Rounds",
+        "repeatEvery": null
+      }
+    },
+    {
+      "title": "Body",
+      "rows": [
+        {
+          "label": "Rnds 7–39",
+          "text": "Knit every rnd. The body is finished when the hat measures 6.5 in / 16.5 cm from the cast-on edge — about 33 rnds at the given gauge; add or remove rnds here if your row gauge differs. (88 sts)",
+          "repeatCount": 33,
+          "stitchCount": 88,
+          "colourChange": null
+        }
+      ],
+      "counter": {
+        "kind": "rows",
+        "title": "Rounds",
+        "repeatEvery": null
+      }
+    },
+    {
+      "title": "Crown",
+      "rows": [
+        {
+          "label": "Rnd 40",
+          "text": "*K9, k2tog; rep from * to end. (80 sts)",
+          "repeatCount": 1,
+          "stitchCount": 80,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 41",
+          "text": "Knit. (80 sts)",
+          "repeatCount": 1,
+          "stitchCount": 80,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 42",
+          "text": "*K8, k2tog; rep from * to end. (72 sts)",
+          "repeatCount": 1,
+          "stitchCount": 72,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 43",
+          "text": "Knit. (72 sts)",
+          "repeatCount": 1,
+          "stitchCount": 72,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 44",
+          "text": "*K7, k2tog; rep from * to end. (64 sts)",
+          "repeatCount": 1,
+          "stitchCount": 64,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 45",
+          "text": "Knit. (64 sts)",
+          "repeatCount": 1,
+          "stitchCount": 64,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 46",
+          "text": "*K6, k2tog; rep from * to end. Change to DPNs when the stitches no longer reach around the circular needle. (56 sts)",
+          "repeatCount": 1,
+          "stitchCount": 56,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 47",
+          "text": "Knit. (56 sts)",
+          "repeatCount": 1,
+          "stitchCount": 56,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 48",
+          "text": "*K5, k2tog; rep from * to end. (48 sts)",
+          "repeatCount": 1,
+          "stitchCount": 48,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 49",
+          "text": "Knit. (48 sts)",
+          "repeatCount": 1,
+          "stitchCount": 48,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 50",
+          "text": "*K4, k2tog; rep from * to end. (40 sts)",
+          "repeatCount": 1,
+          "stitchCount": 40,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 51",
+          "text": "Knit. (40 sts)",
+          "repeatCount": 1,
+          "stitchCount": 40,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 52",
+          "text": "*K3, k2tog; rep from * to end. (32 sts)",
+          "repeatCount": 1,
+          "stitchCount": 32,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 53",
+          "text": "Knit. (32 sts)",
+          "repeatCount": 1,
+          "stitchCount": 32,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 54",
+          "text": "*K2, k2tog; rep from * to end. (24 sts)",
+          "repeatCount": 1,
+          "stitchCount": 24,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 55",
+          "text": "Knit. (24 sts)",
+          "repeatCount": 1,
+          "stitchCount": 24,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 56",
+          "text": "*K1, k2tog; rep from * to end. (16 sts)",
+          "repeatCount": 1,
+          "stitchCount": 16,
+          "colourChange": null
+        },
+        {
+          "label": "Rnd 57",
+          "text": "*K2tog; rep from * to end. (8 sts)",
+          "repeatCount": 1,
+          "stitchCount": 8,
+          "colourChange": null
+        }
+      ],
+      "counter": {
+        "kind": "rows",
+        "title": "Rounds",
+        "repeatEvery": null
+      }
+    }
+  ],
+  "notes": [
+    "Finishing: cut the yarn leaving a 10 in / 25 cm tail. Thread it on the tapestry needle, pass it through the remaining 8 sts twice, pull tight to close the crown and fasten off on the inside. Weave in ends. Steam or wet-block lightly if you like.",
+    "Each decrease round removes 8 sts (one at each of the 8 points); the plain rounds between them keep the crown smooth and rounded.",
+    "For a snugger hat knit the body to 6 in / 15 cm (3 rnds fewer); for a slouchier one knit to 7.5 in / 19 cm (6 rnds more). Adjust the counter goal to match."
+  ]
+}
